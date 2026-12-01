@@ -1,4 +1,6 @@
-# Classy — Cross-Platform Course & Academic Management Platform
+﻿![Classy Preview](./classy_preview.jpg)
+
+# Classy â€” Cross-Platform Course & Academic Management Platform
 
 An offline-first mobile application built with **React Native, TypeScript, and Firebase** to streamline course management, real-time attendance analytics, automated score distribution tracking, and cloud data synchronization for university faculties.
 
@@ -16,3 +18,4 @@ University faculty members often rely on fragmented spreadsheets and manual atte
 - **Real-Time Attendance Analytics:** Instant calculation of attendance thresholds and student eligibility.
 - **Automated Score Distribution:** Track quizzes, midterms, finals, and lab evaluations with automated grading summaries.
 - **Multi-Course Management:** Manage multiple semesters, sections, and student rosters seamlessly.
+
